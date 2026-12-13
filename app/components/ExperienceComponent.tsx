@@ -43,11 +43,11 @@ export default function ExperienceComponent({
           <h4 className="text-michael-white font-semibold mb-2">
             Skills & Tools:
           </h4>
-          <div className="flex flex-wrap gap-2 bg-ocean-light bg-opacity-20 p-3 rounded-lg">
+          <div className="flex flex-wrap gap-2 bg-ocean-light/20 p-3 rounded-lg">
             {skills.map((skill, index) => (
               <span
                 key={index}
-                className="bg-michael-green bg-opacity-50 text-michael-white px-3 py-1 rounded-lg text-sm cursor-default"
+                className="bg-michael-green/50 text-michael-white px-3 py-1 rounded-lg text-sm cursor-default"
               >
                 {skill}
               </span>

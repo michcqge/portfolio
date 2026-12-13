@@ -39,8 +39,8 @@ export default function Navbar() {
           </div>
 
           <li>
-            <Link href="/Software-Resume.pdf" locale={false}>
-              <button className="border-2 border-michael-green hover:bg-michael-green duration-300 text-michael-white font-bold py-2 px-4 rounded">
+            <Link href="/Software-Resume.pdf">
+              <button className="border-2 border-michael-green hover:bg-michael-green duration-300 text-michael-white font-bold py-2 px-4 rounded-sm">
                 Resume
               </button>
             </Link>
