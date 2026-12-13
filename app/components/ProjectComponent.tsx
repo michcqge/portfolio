@@ -27,7 +27,7 @@ export default function ProjectComponent({
         height={200}
         className="w-full h-48 object-cover"
       />
-      <div className="p-6 flex flex-col flex-grow">
+      <div className="p-6 flex flex-col grow">
         <h3 className="text-xl font-semibold text-michael mb-2 group-hover:text-michael-green duration-300">
           {title}
         </h3>
@@ -37,7 +37,7 @@ export default function ProjectComponent({
             {skills.map((tech, index) => (
               <span
                 key={index}
-                className="bg-michael-green bg-opacity-50 text-michael-white px-2 py-1 rounded-lg text-sm"
+                className="bg-michael-green/50 text-michael-white px-2 py-1 rounded-lg text-sm"
               >
                 {tech}
               </span>
